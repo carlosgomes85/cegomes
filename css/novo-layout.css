@@ -1,0 +1,163 @@
+/* Cânticos de Machina — uma revista de ficção científica, feita para leitura. */
+:root {
+  --ink: #10151c;
+  --paper: #f3f0e8;
+  --muted: #b5bec4;
+  --copper: #b9d4ce;
+  --rose: #ff78c8;
+  --line: #39434b;
+}
+body[data-design] { background: var(--ink)!important; }
+body[data-design] .container { max-width: 1360px; }
+body[data-design] .navbar { padding: 16px 0; background: #10151cf2!important; border-color: #39434b; }
+body[data-design] .wordmark { gap: 10px; }
+body[data-design] .brand-symbol { color: var(--rose); font-size: 36px; }
+body[data-design] .navbar-nav .nav-link { font-size: 13px; }
+body[data-design] .navbar-nav .nav-buy { border-color: #8baba6; color: var(--paper)!important; }
+body[data-design] .navbar-nav .nav-buy:hover { background: var(--copper); color: var(--ink)!important; }
+
+/* A imagem e o texto têm seus próprios espaços, como capa e chamada de revista. */
+.story-hero { min-height: 690px; background: #17212a; }
+.hero-art { left: 44%; width: 56%; height: 100%; object-position: 58% center; }
+.hero-shade { background: linear-gradient(90deg, #17212a 0%, #17212a 39%, #17212ac2 48%, transparent 65%), linear-gradient(0deg, #17212a99, transparent 30%); }
+.hero-layout { min-height: 690px; }
+body[data-design] .hero-copy { max-width: 620px; padding: 90px 0 120px; }
+body[data-design] .story-hero h1 { max-width: 620px; margin: 26px 0; font-size: clamp(58px, 6vw, 88px); line-height: 1.02; font-weight: 600; letter-spacing: -.055em; }
+body[data-design] .story-hero h1 em { font-size: .87em; color: #ff78c8; }
+.hero-description { max-width: 35ch; color: #d4dddc; font-size: 17px; }
+.hero-book-title { color: #c6d1d0; }
+body[data-design] .editorial-button { min-height: 54px; border-radius: 0; background: var(--copper); color: #14201f; box-shadow: none; font-size: 13px; }
+body[data-design] .editorial-button:hover { background: #d7e8e3!important; }
+.hero-bottom { border-color: #ffffff40; }
+.theme-strip { justify-content: center; background: #b9d4ce; border: 0; color: #172421; font-weight: 700; }
+.theme-strip i { color: #5b7772; }
+.early-social-proof { background: #202b32; border-color: var(--line); }
+.early-social-proof-inner { padding-top: 36px; padding-bottom: 36px; }
+.early-social-proof blockquote { font-size: clamp(22px, 2.4vw, 32px); line-height: 1.35; }
+body[data-design] main.container > .card-custom > h2, body[data-design] .universe-entry h2 { font-size: clamp(36px, 4vw, 56px); }
+body[data-design] main.container p, body[data-design] main.container li { color: #c6cdd0; font-size: 16px; line-height: 1.8; }
+body[data-design] #livro .capa-livro { transform: none; max-width: 300px; box-shadow: 16px 16px 0 #34424a, 0 24px 50px #0006; }
+body[data-design] #livro .synopsis-flow { background: #1b252d; border: 0; border-left: 2px solid var(--rose); border-radius: 0; }
+body[data-design] .audience-note { background: #202b32; border-color: var(--copper); }
+body[data-design] :is(#livro,#avaliacoes) [role="group"] .btn.btn-primary { border-radius: 0!important; border-color: #7c9994!important; background: transparent!important; color: var(--paper)!important; }
+body[data-design] :is(#livro,#avaliacoes) [role="group"] .btn.btn-primary:hover { background: var(--copper)!important; color: var(--ink)!important; }
+body[data-design] .reading-card, body[data-design] .review-card, body[data-design] .char-card { background: #202b32!important; border-color: var(--line)!important; }
+body[data-design] .universe-link { border-radius: 0; min-height: 360px; }
+body[data-design] .universe-link h3 { font-size: 30px; }
+body[data-design] #video .video-item { background: #202b32; border-radius: 0; }
+body[data-design] #video .short-embed { box-shadow: none; }
+body[data-design] #faq .accordion-item { border-radius: 0!important; border-color: var(--line)!important; }
+body[data-design] #faq .accordion-button, body[data-design] #faq .accordion-button:not(.collapsed) { background: #202b32!important; }
+body[data-design] #faq .accordion-body { background: #19232b!important; }
+body[data-design] .editorial-footer { background: #0c1218!important; }
+body[data-design] .reading-dock { background: #18232bf5; border-color: #53665f; border-radius: 0; }
+body[data-design] .reading-dock a { border-radius: 0; border-color: #75948d; color: #e0eee8; background: transparent; }
+body[data-design].universe-page .universe-heading { padding-top: 64px; border-bottom: 1px solid var(--line); padding-bottom: 36px; }
+body[data-design].universe-page .universe-heading h1 { font-size: clamp(46px, 7vw, 82px); }
+body[data-design].universe-page .universe-tab { border-radius: 0; border-color: #52635f; color: #d9e7e1; }
+body[data-design].universe-page .universe-tab[aria-current="page"] { background: var(--copper); color: var(--ink); border-color: var(--copper); }
+body[data-design].universe-page .universe-book-cta { border-radius: 0; border-color: #75948d; color: #d9e7e1; }
+body[data-design].universe-page .bg-white { background: #202b32!important; border-color: var(--line)!important; }
+@media (max-width: 991px) {
+  body[data-design] .navbar-collapse { background: #17212a; }
+  .hero-art { left: 35%; width: 65%; }
+  .hero-shade { background: linear-gradient(90deg, #17212a 0%, #17212af0 30%, #17212a66 75%), linear-gradient(0deg, #17212a, transparent 35%); }
+}
+@media (max-width: 767px) {
+  body[data-design] .container { padding-inline: 22px; }
+  body[data-design] .navbar { padding: 12px 0; }
+  .story-hero { min-height: 0; padding-top: 250px; }
+  .hero-art { top: 0; left: 0; width: 100%; height: 310px; object-position: center 42%; }
+  .hero-shade { height: 315px; background: linear-gradient(0deg, #17212a, transparent 65%); }
+  .hero-layout { min-height: 0; }
+  body[data-design] .hero-copy { padding: 0 0 80px; }
+  body[data-design] .story-hero h1 { font-size: clamp(42px, 11vw, 58px); margin: 20px 0; }
+  .hero-description { font-size: 16px; line-height: 1.65; }
+  .hero-actions { gap: 14px; }
+  body[data-design] .editorial-button { width: 100%; }
+  body[data-design] .text-link { min-height: 44px; justify-content: flex-start; }
+  .hero-byline { margin-bottom: 0; }
+  .hero-bottom { bottom: 17px; }
+  .theme-strip { justify-content: flex-start; }
+  body[data-design] main.container p, body[data-design] main.container li { font-size: 15px; line-height: 1.75; }
+  body[data-design] #livro .capa-livro { max-width: min(65%, 250px); margin-bottom: 28px!important; }
+  body[data-design] .universe-link { min-height: 270px; }
+  body[data-design] .reading-dock { border-radius: 0; }
+  body[data-design].universe-page .universe-heading { padding-top: 38px; }
+}
+
+/* Luz, movimento e mistério: a aventura começa na própria ilustração. */
+:root {
+  --ink: #101423;
+  --paper: #f7f3ed;
+  --muted: #b9c3d3;
+  --copper: #70e4ff;
+  --rose: #ff78c8;
+  --line: #38445d;
+}
+body[data-design] .navbar { background: #101423f2!important; border-color: #35425b; }
+body[data-design] .brand-symbol { color: #ff78c8; }
+body[data-design] .navbar-nav .nav-buy { border-color: #70e4ff; }
+.story-hero { background: #141b30; }
+.hero-art { left: 36%; width: 64%; object-position: 53% center; }
+.hero-shade { background: linear-gradient(90deg, #141b30 0%, #141b30f5 32%, #141b30a8 48%, transparent 72%), linear-gradient(0deg, #141b30b8, transparent 35%); }
+.story-hero::after { content: ''; position: absolute; z-index: 0; top: 0; left: 0; width: min(28vw, 320px); height: 3px; background: #ff78c8; pointer-events: none; }
+.hero-layout { z-index: 1; }
+body[data-design] .story-hero h1 em { color: #ff78c8; }
+.hero-description { color: #e0e5ef; }
+.hero-book-title { color: #a6dce9; }
+body[data-design] .editorial-button { background: #ff78c8; color: #20202c; }
+body[data-design] .editorial-button:hover { background: #ffa9dc!important; }
+body[data-design] .text-link:hover { color: #9be3f1; }
+.play-symbol { border-color: #70e4ff; color: #70e4ff; }
+.theme-strip { background: #8aeaff; color: #172638; }
+.theme-strip i { color: #8b4772; }
+.early-social-proof { background: #1b263d; }
+body[data-design] #livro .capa-livro { box-shadow: 12px 12px 0 #d758a6, 24px 24px 0 #394c70, 0 28px 55px #0008; }
+body[data-design] #livro .synopsis-flow { background: #1b2539; border-left-color: #70e4ff; }
+body[data-design] .audience-note { background: #222c43; border-color: #ff78c8; }
+body[data-design] .universe-link { border-color: #586483; }
+body[data-design] .universe-link::after { background: linear-gradient(0deg, #101423 0%, #101423ba 40%, transparent 85%); }
+body[data-design] .universe-link-label { color: #a0f0ff; }
+body[data-design] .universe-link:hover { border-color: #ff78c8; }
+body[data-design] .reading-card, body[data-design] .review-card, body[data-design] .char-card { background: #1c263a!important; }
+body[data-design] #video .video-item { background: #1c263a; }
+body[data-design] #faq .accordion-button, body[data-design] #faq .accordion-button:not(.collapsed) { background: #202b41!important; }
+body[data-design] #faq .accordion-body { background: #182237!important; }
+body[data-design] .reading-dock { background: #172136f5; border-color: #617395; }
+body[data-design] .reading-dock a { border-color: #70e4ff; color: #e1f9ff; }
+body[data-design].universe-page .bg-white { background: #1c263a!important; }
+body[data-design].universe-page .universe-heading { border-bottom-color: #536480; }
+body[data-design].universe-page .universe-tab[aria-current="page"] { background: #70e4ff; border-color: #70e4ff; color: #111c2a; }
+@media (max-width: 991px) {
+  body[data-design] .navbar-collapse { background: #172138; }
+  .hero-art { left: 30%; width: 70%; }
+  .hero-shade { background: linear-gradient(90deg, #141b30 0%, #141b30ee 30%, #141b3066 76%), linear-gradient(0deg, #141b30, transparent 35%); }
+}
+@media (max-width: 767px) {
+  .story-hero { padding-top: 250px; }
+  .hero-art { left: 0; width: 100%; height: 315px; object-position: center 42%; }
+  .hero-shade { height: 320px; background: linear-gradient(0deg, #141b30, transparent 67%); }
+  .story-hero::after { width: 100px; }
+  body[data-design] #livro .capa-livro { box-shadow: 8px 8px 0 #d758a6, 16px 16px 0 #394c70, 0 20px 40px #0008; }
+}
+
+/* Neon pontual, inspirado nas luzes da cidade da ilustração. */
+body[data-design] .brand-symbol { text-shadow: 0 0 12px #ff78c855; }
+body[data-design] .hero-copy .eyebrow > span { box-shadow: 0 0 9px #ff78c8aa; }
+body[data-design] .hero-book-title { text-shadow: 0 0 14px #70e4ff40; }
+body[data-design] .editorial-button { box-shadow: 0 0 18px #ff78c838; }
+body[data-design] .editorial-button:hover { box-shadow: 0 0 24px #ff78c866; }
+body[data-design] .play-symbol { box-shadow: 0 0 10px #70e4ff33, inset 0 0 8px #70e4ff1a; }
+body[data-design] .navbar-nav .nav-buy:hover,
+body[data-design] .universe-link:hover { box-shadow: 0 0 18px #70e4ff26; }
+body[data-design] .universe-link-label { text-shadow: 0 0 12px #70e4ff4d; }
+body[data-design] .reading-dock a:hover { box-shadow: 0 0 12px #70e4ff30; }
+
+/* A avaliação complementa a abertura sem disputar atenção com o título. */
+.early-social-proof-inner { padding-top: 26px; padding-bottom: 26px; }
+.early-social-proof blockquote { font-size: clamp(18px, 1.65vw, 23px); line-height: 1.4; }
+@media (max-width: 767px) {
+  .early-social-proof-inner { padding-top: 22px; padding-bottom: 22px; }
+  .early-social-proof blockquote { font-size: 18px; }
+}
