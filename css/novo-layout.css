@@ -106,8 +106,8 @@ body[data-design] .navbar-nav .nav-buy { border-color: #70e4ff; }
 body[data-design] .story-hero h1 em { color: #ff78c8; }
 .hero-description { color: #e0e5ef; }
 .hero-book-title { color: #a6dce9; }
-body[data-design] .editorial-button { background: #ff78c8; color: #20202c; }
-body[data-design] .editorial-button:hover { background: #ffa9dc!important; }
+body[data-design] .editorial-button { background: #29354b; border: 1px solid #617395; color: #e0e5ef; }
+body[data-design] .editorial-button:hover { background: #35435a!important; }
 body[data-design] .text-link:hover { color: #9be3f1; }
 .play-symbol { border-color: #70e4ff; color: #70e4ff; }
 .theme-strip { background: #8aeaff; color: #172638; }
@@ -146,8 +146,6 @@ body[data-design].universe-page .universe-tab[aria-current="page"] { background:
 body[data-design] .brand-symbol { text-shadow: 0 0 12px #ff78c855; }
 body[data-design] .hero-copy .eyebrow > span { box-shadow: 0 0 9px #ff78c8aa; }
 body[data-design] .hero-book-title { text-shadow: 0 0 14px #70e4ff40; }
-body[data-design] .editorial-button { box-shadow: 0 0 18px #ff78c838; }
-body[data-design] .editorial-button:hover { box-shadow: 0 0 24px #ff78c866; }
 body[data-design] .play-symbol { box-shadow: 0 0 10px #70e4ff33, inset 0 0 8px #70e4ff1a; }
 body[data-design] .navbar-nav .nav-buy:hover,
 body[data-design] .universe-link:hover { box-shadow: 0 0 18px #70e4ff26; }
